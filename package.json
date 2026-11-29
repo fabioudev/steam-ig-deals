@@ -23,13 +23,13 @@
     "check": "npm run lint && npm run typecheck && npm run test && npm run test:lua"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.8",
+    "@biomejs/biome": "2.6.9",
     "@steambrew/starlight": "1.1.7",
-    "@types/node": "26.6.6",
-    "@types/react": "19.3.0",
+    "@types/node": "26.6.11",
+    "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
     "happy-dom": "21.0.4",
     "typescript": "5.9.3",
-    "vitest": "5.1.1"
+    "vitest": "5.1.2"
   }
 }
